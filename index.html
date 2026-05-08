@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatly | Nền tảng hỗ trợ khách hàng thông minh</title>
+    <meta name="description" content="Chatly cung cấp giải pháp Chat Widget hiện đại, tích hợp AI giúp doanh nghiệp kết nối khách hàng hiệu quả.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo">
+                <i class="fas fa-comment-dots"></i>
+                <span>Chatly</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#features">Tính năng</a></li>
+                <li><a href="#pricing">Bảng giá</a></li>
+                <li><a href="#about">Về chúng tôi</a></li>
+            </ul>
+            <button class="btn btn-primary">Bắt đầu ngay</button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div class="hero-content">
+                <h1>Kết nối khách hàng <br><span class="text-gradient">Theo cách thông minh</span></h1>
+                <p>Nâng tầm trải nghiệm người dùng với Chat Widget tích hợp AI. Tăng tỷ lệ chuyển đổi và hỗ trợ khách hàng 24/7 một cách tự động.</p>
+                <div class="hero-btns">
+                    <button class="btn btn-primary btn-lg">Dùng thử miễn phí</button>
+                    <button class="btn btn-outline btn-lg">Xem Demo</button>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="blob-wrapper">
+                    <div class="blob"></div>
+                    <div class="hero-card">
+                        <div class="card-header">
+                            <div class="dots"><span></span><span></span><span></span></div>
+                        </div>
+                        <div class="card-body">
+                            <div class="skeleton line-1"></div>
+                            <div class="skeleton line-2"></div>
+                            <div class="skeleton line-3"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features container">
+            <h2 class="section-title">Tại sao chọn Chatly?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-bolt"></i>
+                    <h3>Tốc độ vượt trội</h3>
+                    <p>Phản hồi khách hàng ngay lập tức với hệ thống xử lý thời gian thực.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-brain"></i>
+                    <h3>Tích hợp AI</h3>
+                    <p>Tự động trả lời các câu hỏi thường gặp một cách thông minh và tự nhiên.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Bảo mật tối đa</h3>
+                    <p>Dữ liệu khách hàng được mã hóa đầu cuối và bảo mật tuyệt đối.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Chat Widget -->
+    <div class="chat-widget-container">
+        <div id="chat-window" class="chat-window hidden">
+            <div class="chat-header">
+                <div class="user-info">
+                    <div class="avatar">
+                        <img src="https://api.dicebear.com/6.x/avataaars/svg?seed=Felix" alt="Support Avatar">
+                        <span class="status-dot"></span>
+                    </div>
+                    <div class="details">
+                        <h4>Hỗ trợ Chatly</h4>
+                        <p>Đang trực tuyến</p>
+                    </div>
+                </div>
+                <button id="close-chat" class="close-btn"><i class="fas fa-times"></i></button>
+            </div>
+            <div id="chat-messages" class="chat-messages">
+                <div class="message bot">
+                    <div class="msg-content">Chào bạn! Tôi có thể giúp gì cho bạn hôm nay?</div>
+                    <div class="msg-time">Vừa xong</div>
+                </div>
+            </div>
+            <div class="chat-input-area">
+                <input type="text" id="user-input" placeholder="Nhập tin nhắn..." autocomplete="off">
+                <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+        
+        <button id="chat-toggle" class="chat-toggle-btn">
+            <i class="fas fa-comment-alt"></i>
+            <i class="fas fa-times hidden"></i>
+        </button>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Chatly Platform. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
